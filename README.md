@@ -16,6 +16,7 @@
 
 | Project | Description | Stars |
 | --- | --- | --- |
+| [Watchless][14] | Paste a YouTube link, get a complete, detailed article, even when the video has no captions. Local Whisper transcription, scene frames and Claude writing on Apple Silicon. Python + Svelte. | ![stars](https://img.shields.io/github/stars/YungBenn/watchless?style=flat&logo=github) |
 | [tally.chat][13] | Self-hosted AI chat app for your own API keys, built around the prompt cache: keeps it warm while you read and shows what every turn costs. Next.js + Convex. | ![stars](https://img.shields.io/github/stars/YungBenn/tally-chat?style=flat&logo=github) |
 | [Kryzov][1] | Terminal-native BTC/USD market research AI agent for Hyperliquid derivatives. Multi-provider LLM (OpenAI, Anthropic, Ollama, ...) built with Bun. | ![stars](https://img.shields.io/github/stars/YungBenn/kryzov?style=flat&logo=github) |
 | [Valuequake][2] (WIP) | Estimates how strongly news will move specific ETFs, then measures those estimates against what actually happened (abnormal returns, base rates, calendar baseline). | ![stars](https://img.shields.io/github/stars/YungBenn/valuequake?style=flat&logo=github) |
@@ -68,3 +69,4 @@
 [11]: https://github.com/YungBenn/wa-yungbot
 [12]: https://github.com/YungBenn/keygen
 [13]: https://github.com/YungBenn/tally-chat
+[14]: https://github.com/YungBenn/watchless
